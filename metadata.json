@@ -1,0 +1,6 @@
+{
+  "name": "Getripping vs. PulseBoost AI — Karşılaştırma Raporu",
+  "description": "Getripping ve PulseBoost AI platformlarının çalışma mekanizmalarını, yapay zekâ mimarilerini, maliyet yapılarını ve kullanım senaryolarını inceleyen teknik karşılaştırma raporu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
